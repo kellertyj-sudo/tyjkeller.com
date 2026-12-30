@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A value case your buyer can take to the CFO · Ty Keller</title>
+<meta name="claude:search" content="A worked sample business case for an observability platform at a made-up retailer. The reader changes downtime, cost and price inputs and sees three-year net value, year-by-year bars and the break-even point. Deep teal page with a white calculator card. Also called an ROI or value engineering example.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A worked example of a conservative observability value case, by Ty Keller. The customer is made up.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A value case your buyer can take to the CFO">
+<meta property="og:description" content="A worked example by Ty Keller. The customer is made up; the method is real.">
+<meta property="og:image" content="https://tyjkeller.com/ty-keller-link-preview.png">
+<meta name="theme-color" content="#0B4A45">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..700&family=Sora:wght@500;600;700&display=swap">
+<style>
+:root,:root[data-theme]{color-scheme:dark;--bg:#0B4A45;--band:#093B37;--surf:#0F5A54;--ink:#F2F5F3;--soft:#D5E3E0;--muted:#B8D0CB;--line:#2D7A72;--amber:#F4B740;--dark:#0B1F1D;--card:#F2F5F3;--cmuted:#4E625F;--teal:#0B5E57;--fline:#C9D6D3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)}a:hover{color:var(--amber)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.tool :focus-visible{outline-color:var(--teal)}
+h1,h2,h3{font-family:Sora,"DM Sans",sans-serif;letter-spacing:-.03em;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,4.6vw,58px);line-height:1.05}
+h2{font-size:clamp(28px,3.2vw,40px);line-height:1.1}
+h3{font-size:20px;font-weight:600;margin-bottom:6px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(16px,4vw,32px)}
+.band{background:var(--band)}
+.sec{padding-block:clamp(48px,7vw,88px)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:14px;font-size:15px;color:var(--muted)}
+.me{display:flex;align-items:center;gap:12px;min-height:48px;text-decoration:none;font:600 18px Sora,sans-serif}
+.me img{width:40px;height:40px;border-radius:50%}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,64px);align-items:start;padding-block:clamp(16px,3vw,36px) clamp(56px,7vw,88px)}
+.sub{font-size:20px;line-height:1.5;color:var(--soft);margin:20px 0 0}
+.hero p.n{color:var(--muted);margin:16px 0 0}
+.lede{font-size:19px;color:var(--soft);max-width:700px;margin:14px 0 0}
+.tool{color-scheme:light;background:var(--card);color:var(--dark);border-radius:22px;padding:clamp(18px,2.4vw,28px);box-shadow:0 30px 60px rgba(4,30,28,.45);display:flex;flex-direction:column;gap:18px}
+.tool h2{font-size:clamp(21px,2.1vw,26px)}
+.hint{margin:0;font-size:14px;color:var(--cmuted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px 16px}
+.fld{display:flex;flex-direction:column;gap:4px}
+.fld label{font-size:14px;font-weight:600}
+.fld small{font-size:13px;line-height:1.4;color:var(--cmuted)}
+.tool input{font:400 16px "DM Mono",ui-monospace,monospace;text-align:right;color:var(--dark);background:#fff;border:1px solid var(--fline);border-radius:10px;min-height:44px;padding:0 12px;width:100%}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--fline);background:#fff;color:var(--dark);font:500 15px "DM Sans",sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+.result{background:#fff;border:1px solid #DCE5E3;border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:14px}
+.big{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px}
+.big b{font:700 clamp(30px,3.4vw,40px)/1 Sora,sans-serif;letter-spacing:-.03em;color:var(--teal);white-space:nowrap}
+.big b.neg{color:#9B2C1C}
+.yr{display:grid;grid-template-columns:52px minmax(0,1fr) 84px;gap:4px 10px;align-items:center;font-size:14px}
+.yr .t{height:11px;border-radius:99px;background:#E6EDEB;overflow:hidden}
+.yr i{display:block;height:100%;border-radius:99px}
+.yr .y{grid-row:span 2;font-weight:600}
+.yr .m{font:14px "DM Mono",ui-monospace,monospace;text-align:right;white-space:nowrap}
+.verdict{margin:0;padding:10px 12px;border-radius:10px;font-weight:600;background:#DDF0EA}
+.verdict.no{background:#F7D9D4}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:18px;margin-top:32px}
+.cards article{background:var(--surf);border-radius:18px;padding:24px}
+.cards p{margin:0;color:var(--soft)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.split p{color:var(--soft)}
+.cards article{background:transparent;border:1px solid var(--amber)}
+.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:24px}
+.steps li{border-top:2px solid var(--amber);padding-top:14px}
+.steps span{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;background:var(--amber);color:var(--dark)}
+.btn:hover{background:#F8C866;color:var(--dark)}
+.contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+footer{font-size:14px;color:var(--muted);padding-block:24px 36px}
+footer p{margin:0 0 8px}
+@media(max-width:900px){.hero,.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a class="me" href="../"><img src="../ty-keller-avatar.jpg" alt="">Ty Keller</a><span>Prepared for Elastic's value engineering team</span></header>
+<main>
+<section class="wrap hero">
+<div>
+<h1>A value case your buyer can take to the CFO.</h1>
+<p class="sub">When I was a technology buyer, my CFO once told me, “I have unlimited tolerance for your pain.” Wanting a product was never enough. I had to bring him a case that made him want to move.</p>
+<p class="sub">When a vendor opened with a giant ROI number, I knew I'd have to build that case myself. Now I build the one I wanted to be handed: the customer's own data, and math they can defend without me in the room.</p>
+<p class="n">The example is an online retailer with three monitoring tools, so engineers piece an outage together from three places. Elastic Observability would replace two of them, the log tool and the application monitoring tool, and put logs, metrics and traces together. The retailer, its numbers and the Elastic price are made up. The 20% is near the low end of what Elastic customers have reported.</p>
+<p class="n">Change any number. If you think one is too generous, lower it and see if the case still holds.</p>
+</div>
+<section class="tool" aria-labelledby="tt">
+<h2 id="tt">Does it pay for itself?</h2>
+<div><p class="hint" style="margin-bottom:8px">Whose cost of downtime do we use?</p>
+<div class="seg" role="group" aria-label="Cost of downtime"><button type="button" data-c="20000" aria-pressed="true">Finance: $20,000 an hour</button><button type="button" data-c="50000" aria-pressed="false">IT: $50,000 an hour</button></div></div>
+<div class="grid">
+<div class="fld"><label for="hours">Hours down last year</label><input id="hours" inputmode="decimal" value="60"><small>From the customer's incident tickets</small></div>
+<div class="fld"><label for="cost">Cost of an hour down</label><input id="cost" inputmode="decimal" value="$20,000"><small>Lost profit, from their finance team</small></div>
+<div class="fld"><label for="cut">Fewer hours down</label><input id="cut" inputmode="decimal" value="20%"><small>Elastic customers report 15% to 35% faster fixes</small></div>
+<div class="fld"><label for="tools">Two tools Elastic replaces, per year</label><input id="tools" inputmode="decimal" value="$100,000"><small>From the contracts they'd cancel</small></div>
+<div class="fld"><label for="price">Elastic, year one</label><input id="price" inputmode="decimal" value="$200,000"><small>Made up. Real pricing depends on data volume</small></div>
+<div class="fld"><label for="grow">Growth in Elastic cost, per year</label><input id="grow" inputmode="decimal" value="10%"><small>Made up. More data costs more</small></div>
+<div class="fld"><label for="setup">One-time setup</label><input id="setup" inputmode="decimal" value="$80,000"><small>Made up. Often left out, so I ask</small></div>
+<div class="fld"><label for="live">Months of value in year one</label><input id="live" inputmode="decimal" value="9"><small>Time to set up and switch over</small></div>
+</div>
+<div class="result">
+<div class="big"><span>Net value over three years</span><b id="net">$193,000</b></div>
+<div id="bars"></div>
+<p class="hint">Green is value, brown is cost.</p>
+<p class="verdict" id="verdict" aria-live="polite"></p>
+</div>
+<button type="button" id="reset" style="align-self:flex-start;min-height:44px;border:0;background:none;padding:0;color:var(--teal);font:600 15px 'DM Sans',sans-serif;text-decoration:underline;cursor:pointer">Reset the example</button>
+</section>
+</section>
+
+<section class="band sec"><div class="wrap split">
+<div><h2>Finance picks the number.</h2>
+<p>In this example, IT said an hour down costs $50,000, counting every missed order. Finance looked at one real outage and found that most shoppers came back the next day. They counted only the profit on orders that never came back, plus the cost of the fix. Their figure was $20,000.</p>
+<p>I use theirs. The case gets smaller, but now the CFO's own team stands behind it.</p></div>
+<div><h2>Two old tools have to go.</h2>
+<p>The retailer spends $100,000 a year on the two tools Elastic would replace. Cutting downtime alone leaves the case $82,000 short over three years, so retiring them goes in the project plan with an owner and a date. I've assumed the people who run those tools today would run Elastic, with nobody added.</p>
+<p>Setup and the switchover make year one cost $25,000 more than it returns. It pays back early in year two, so I'd present it as a three-year decision.</p></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h2>What I left out</h2>
+<p class="lede">These could make the case much bigger. They go in when the customer can measure them.</p>
+<div class="cards">
+<article><h3>Operations time saved</h3><p>Faster diagnosis frees up engineers, but they get paid either way. It counts when it replaces a planned hire or a contractor.</p></article>
+<article><h3>Developer time saved</h3><p>The same problem, spread across more people. It's worth mentioning to the CTO, but I wouldn't put it in the CFO's total.</p></article>
+<article><h3>Outages prevented</h3><p>Elastic's anomaly detection may catch some problems before they become outages. I only count shorter outages until the incident reports show there are fewer of them.</p></article>
+<article><h3>Customers kept</h3><p>Start measuring this now. After each outage, compare shoppers who hit errors with similar shoppers who didn't. Who bought again within 90 days? A few outages in, the customer will see whether there's a pattern worth adding.</p></article>
+</div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+<h2>How we'd find out if I was right</h2>
+<p class="lede">A value case should get checked after the sale. This one can be, because the data should already be in the customer's ticketing system.</p>
+<ol class="steps">
+<li><h3>Before they sign</h3><span>Pull 12 months of major incidents. Agree on what counts as downtime and when the clock starts and stops.</span></li>
+<li><h3>90 days after go-live</h3><span>Check that teams are using it and the old tools are on their way out.</span></li>
+<li><h3>Before renewal</h3><span>Pull the same incident report, compare it with the first one, and show the customer what they got.</span></li>
+<li><h3>With the next customer</h3><span>Use the measured result in place of the 20%, with the first customer's name removed.</span></li>
+</ol>
+</div></section>
+
+<section class="sec"><div class="wrap split">
+<div><h2>Where the 362% goes</h2>
+<p>Forrester's 2026 study, commissioned by Elastic, found a 362% ROI for a composite company with $10 billion in revenue. It has downtime falling 65% to 75%. This case uses 20%, so I'd show the study last, as a reason to think the case is low.</p>
+<p>If it comes first, the person who wants Elastic still has to go build their own case for the CFO.</p></div>
+<div><h2>What I'd want to build</h2>
+<p>The 20% is the softest number here. Customers in the Forrester study reported fixing issues 15% to 35% faster, and PepsiCo reports 30%. The case still pays back at 15%. But I'm assuming that faster fixes cut downtime by the same amount.</p>
+<p>I'd like to replace it with before-and-after results from many Elastic customers, collected the way I described above.</p>
+<p>We'd need those numbers for the renewal anyway, to show each customer what they got. With names removed and results grouped by industry, they also become a model for winning new business. A seller meeting a new retailer could open with what other retailers measured, then swap in that customer's own numbers.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap sec contact"><h2>Tell me where you'd push on this.</h2><a class="btn" href="mailto:tyjkeller@outlook.com">tyjkeller@outlook.com</a></div></section>
+</main>
+<footer class="wrap">
+<p>Sources: <a href="https://www.elastic.co/customers/pepsico">PepsiCo customer story, Elastic</a> · <a href="https://tei.forrester.com/go/elastic/observability">Total Economic Impact of Elastic Observability, Forrester Consulting, September 2026</a></p>
+<p>Independent work by Ty Keller. Not affiliated with or endorsed by Elastic, Forrester or PepsiCo. Totals are not discounted. At the 10% rate Forrester uses, the example's $193,000 would be about $143,000.</p>
+</footer>
+<script>
+{
+const D={hours:60,cost:20000,cut:20,tools:100000,price:200000,grow:10,setup:80000,live:9};
+const pct=k=>k==='cut'||k==='grow';
+const $=id=>document.getElementById(id);
+const usd=n=>(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
+const show=(k,n)=>pct(k)?n+'%':k==='hours'||k==='live'?String(n):usd(n);
+const read=k=>{const n=parseFloat($(k).value.replace(/[^0-9.]/g,''))||0;return pct(k)?Math.min(100,n):k==='live'?Math.min(12,n):n};
+function calc(d){
+  const live=[d.live/12,1,1],g=1+d.grow/100,years=2+d.live/12,full=d.hours*d.cost*d.cut/100+d.tools;
+  const val=live.map(m=>full*m),cost=[d.price+d.setup,d.price*g,d.price*g*g];
+  const sum=a=>a.reduce((x,y)=>x+y,0),base=d.hours*d.cost*years;
+  return{val,cost,net:sum(val)-sum(cost),be:base?(sum(cost)-d.tools*years)/base*100:null};
+}
+function draw(){
+  const d=Object.fromEntries(Object.keys(D).map(k=>[k,read(k)])),r=calc(d),max=Math.max(...r.val,...r.cost,1);
+  $('net').textContent=usd(r.net);$('net').className=r.net<0?'neg':'';
+  $('bars').innerHTML=r.val.map((v,i)=>`<div class="yr" style="margin-bottom:10px"><span class="y">Year ${i+1}</span><span class="t"><i style="width:${v/max*100}%;background:#0B5E57"></i></span><span class="m">${usd(v)}</span><span class="t"><i style="width:${r.cost[i]/max*100}%;background:#A8650A"></i></span><span class="m">${usd(r.cost[i])}</span></div>`).join('');
+  const be=r.be===null?null:Math.ceil(r.be);
+  $('verdict').className='verdict'+(r.net<0?' no':'');
+  $('verdict').textContent=be!==null&&be<=0?'It pays for itself on retired tools alone.':r.net>=0?`It holds. It breaks even if downtime falls about ${be}%.`:be===null||be>100?"It doesn't pay for itself on these numbers.":`It misses. Downtime would have to fall about ${be}% to break even. Start smaller.`;
+  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.c===d.cost)));
+}
+Object.keys(D).forEach(k=>{$(k).addEventListener('input',draw);$(k).addEventListener('change',()=>{$(k).value=show(k,read(k));draw()})});
+document.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>{$('cost').value=usd(+b.dataset.c);draw()}));
+$('reset').addEventListener('click',()=>{Object.keys(D).forEach(k=>{$(k).value=show(k,D[k])});draw()});
+draw();
+}
+</script>
+</body>
+</html>
